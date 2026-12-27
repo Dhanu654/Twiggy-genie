@@ -160,20 +160,20 @@ The project focuses on the following safeguards:
 
 
 
-## 8. Live Application
 
-The deployed application can be accessed here:
 
-**[Open Twiggy Genie](https://twiggy-genieapp.cloud.run/)**
-
-## 9. Screenshots
+## 8. Screenshots
 
 <img width="935" height="398" alt="Home page" src="https://github.com/user-attachments/assets/29cea15d-b71d-46ff-a9a4-3caf0c6c8e24" />
 <img width="1884" height="798" alt="image" src="https://github.com/user-attachments/assets/d40ca972-ab12-47ad-810e-7d95a15a27fd" />
 <img width="1900" height="816" alt="image" src="https://github.com/user-attachments/assets/94da418d-85f2-4b45-b57e-89d6951544de" />
 <img width="1858" height="826" alt="image" src="https://github.com/user-attachments/assets/bb1f8c52-30fc-4d3f-9384-17f65a392511" />
 
+## 9. Live Application
 
+The deployed application can be accessed here:
+
+**[Open Twiggy Genie](https://twiggy-genieapp.cloud.run/)**
 
 
 
