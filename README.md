@@ -221,5 +221,5 @@ The project evaluation should cover the following areas:
 | Response Latency | Time taken to complete a request. |
 | API Cost | Estimated AI usage cost. |
 
-Evaluation results should be added after running the test suite. Only report measured results; do not use estimated or assumed scores as actual results.
+
 
